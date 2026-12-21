@@ -6,7 +6,7 @@
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Platform](https://img.shields.io/badge/platform-M5%20PaperS3-green)
 ![Framework](https://img.shields.io/badge/ESP--IDF-v5.5-red)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -143,9 +143,13 @@ cd tests/srs_pc && make && ./srs_pc_tests
   参考实现（本工程代码为独立实现）
 - SM-2 算法 © SuperMemo World
 
-## 开源协议
+## 许可证
 
-本工程自有代码（`main/`、`tests/`、`tools/`、`docs/`）以 **MIT License**
+本工程自有代码（`main/`、`tests/`、`tools/`、`docs/`）以 **MITNC-1.0（MIT + NO CLAUDE）**
 发布，见 [LICENSE](LICENSE)。
 
 `components/epdiy/` 为第三方组件，遵循其自身 LGPL-3.0 协议。
+
+本次变更仅适用于本项目有权重新授权的自有内容；此前已按 MIT 获得的授权仍然有效。第三方内容保留各自原有许可证与版权声明。MITNC-1.0 是源码可用（source-available）许可，而非 OSI 认可的开源许可。
+
+MITNC-1.0 不适用于第三方组件，不限制 LGPL-3.0 所保障的组件使用、修改、重新链接及其他权利。
